@@ -29,7 +29,7 @@ tags:
 - [Barchart](https://www.barchart.com/)
 - [EOD Historical Data](https://eodhistoricaldata.com/)
 - [Finnhub](https://finnhub.io/)
-- [IEX Cloud](https://iexcloud.io/)
+- [TradingLookup](https://tradinglookup.com/data/)
 - [Polygon](https://polygon.io/)
 - [Tradier](https://tradier.com/)
 - [Yahoo Finance](https://finance.yahoo.com/)
