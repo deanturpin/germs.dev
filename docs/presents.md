@@ -137,6 +137,7 @@ Inspiration for presents. Some of the shops are in Brighton, UK.
 
 ## Art
 
+- [Atlas of Dreams](https://www.instagram.com/atlasofdreams_/)
 - [Eirlys Studio](https://eirlysstudio.com/): art boards
 - [Prescription](https://www.prescriptionart.com/products/pattern-up-soak-up-those-lies)
 - [Thicket Design](https://thicketdesign.com/shop)
