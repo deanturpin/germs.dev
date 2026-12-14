@@ -117,7 +117,7 @@ Inspiration for presents. Some of the shops are in Brighton, UK.
 - [Hoops + Chains LDN](https://hoopsandchains.com/): waterproof hoops and chains, designed in South London
 - [Jeremy Hoye](https://www.jeremy-hoye.co.uk/): long-established Brighton-based jeweller (near the station)
 - [Køss Design](https://www.instagram.com/kossdesign.shop/): Paris-designed Miyuki bead bracelets, earrings and necklaces ([shop](https://kossdesign.com/))
-- [Loel](https://loel.co.uk/): gold
+- [Loel](https://loel.co.uk/): gold, handcrafted in Italy ([Instagram](https://www.instagram.com/loelandco/))
 - [Missoma](https://www.missoma.com/products/zenyu-fan-necklace-18ct-gold-plated): tops 14ct
 - [Myya](https://www.instagram.com/myyazcom): custom pieces
 - [Sarah Layton](https://sarahlayton.co.uk/): gold plated
