@@ -133,6 +133,7 @@ Inspiration for presents. Some of the shops are in Brighton, UK.
 ## Home
 
 - [Elephant candlestick](https://www.hi-werns.com/uk/Candle-holder-parrot-on-elephant-pink-blue-white/54381)
+- [Margo Selby](https://www.margoselby.com/): bold woven textiles, cushions, rugs and throws from her studio in Whitstable, Kent ([Instagram](https://www.instagram.com/margoselbystudio/))
 - [Peugeot Saveurs](https://uk.peugeot-saveurs.com/en/bali-palais-des-epices-bali-black-cast-iron-pepper-mill-and-its-salt-cellar-as-a-gift-box.html)
 - [Stackable cat glasses](https://doiydesign.com/products/kitty-ginger/)
 - [The White Company](https://www.thewhitecompany.com/uk/): candles, diffusers, etc.
