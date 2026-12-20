@@ -121,6 +121,7 @@ Inspiration for presents. Some of the shops are in Brighton, UK.
 - [Monica Vinader](https://www.monicavinader.com/): recycled gold and silver, engravable, demi-fine
 - [Missoma](https://www.missoma.com/products/zenyu-fan-necklace-18ct-gold-plated): tops 14ct
 - [Myya](https://www.instagram.com/myyazcom): custom pieces
+- [Rachel Entwistle](https://rachelentwistle.co.uk/products/solid-gold-modern-primitive-mini-studs): Modern Primitive mini studs in solid 9ct or 18ct gold, handcrafted from recycled gold, shop in London
 - [Sarah Layton](https://sarahlayton.co.uk/): gold plated
 - [Stargaze](https://stargazejewelry.com/collections/drop-02): least expensive
 - The Octopus Ring
