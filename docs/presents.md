@@ -126,6 +126,7 @@ Inspiration for presents. Some of the shops are in Brighton, UK.
 - [Stargaze](https://stargazejewelry.com/collections/drop-02): least expensive
 - The Octopus Ring
 - [The Great Frog](https://www.thegreatfroglondon.com/): slightly macabre, silver only
+- [Vittoria Society](https://www.vittoriasociety.co.uk/products/gold-on-sterling-silver-natural-baltic-amber-crab-pendant): Marina crab pendant, Baltic amber in 18ct gold plated sterling silver
 
 ## T-shirts
 
